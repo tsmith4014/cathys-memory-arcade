@@ -68,6 +68,12 @@ npx playwright install chromium-headless-shell
 npm run test:e2e
 ```
 
+## Signal refresh and deployment
+
+The [deployment workflow](.github/workflows/deploy.yml) refreshes the signal reel and publishes the arcade to GitHub Pages. It runs daily at 12:17 UTC, on pushes to `main`, and on demand from the Actions tab.
+
+GitHub may pause scheduled runs after 60 days without repository activity. If that happens, open [the workflow in Actions](https://github.com/tsmith4014/cathys-memory-arcade/actions/workflows/deploy.yml) and select **Enable workflow**.
+
 ## Content boundaries
 
 The MIT license covers source code only. Family photographs, memorial materials, and generated art remain all rights reserved by the Thompson-Smith family. Commercial game titles are referenced only as personal memories; no commercial character or cabinet artwork is reproduced.
